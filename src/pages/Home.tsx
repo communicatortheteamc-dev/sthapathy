@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { motion } from "framer-motion";
 import LatestProjectsAndTeam from '../components/LatestProjectsAndTeam';
 import GalleryAndContactSection from '../components/GalleryAndContactSection';
+import { Link } from "react-router-dom";
 
 const graduation_transparentIcon = "/icons/graduation_transparent.png";
 const books_transparentIcon = "/icons/books_transparent.png";
@@ -13,10 +14,10 @@ const mic_transparentIcon = "/icons/mic_transparent.png";
 const pray_transparentIcon = "/icons/pray_transparent.png";
 const scroll_transparentIcon = "/icons/scroll_transparent.png";
 const activities = [
-  { title: "Workshops & Training Camps",  image: "/activities-img1.jpg", },
-  { title: "Publications & Knowledge Sharing" ,  image: "/activities-img2.jpg",},
-  { title: "Cultural Outreach & Heritage Walks" ,  image: "/activities-img3.jpeg",},
-  { title: "Social Service & Artisan Welfare" ,  image: "/activities-img4.jpg",},
+  { title: "Workshops & Training Camps", image: "/activities-img1.jpg", link: "/workshops" },
+  { title: "Publications & Knowledge Sharing", image: "/activities-img2.jpg", link: "/publications-Knowledge" },
+  { title: "Cultural Outreach & Heritage Walks", image: "/activities-img3.jpeg", link: "/heritage-walks" },
+  { title: "Social Service & Artisan Welfare", image: "/activities-img4.jpg", link: "/social-service" },
 ];
 
 const Home = () => {
@@ -90,7 +91,7 @@ const Home = () => {
         <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
           {/* Section Title */}
           <h2 className="text-3xl sm:text-4xl font-serif text-center text-[#494433] mb-10 sm:mb-16 tracking-wide">
-            About Us
+              
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-6 items-center max-w-6xl mx-auto">
@@ -228,36 +229,35 @@ const Home = () => {
 
           <div className="flex flex-wrap justify-center gap-6">
             {activities.map((item, i) => (
-              <motion.div
-                key={i}
-                whileHover={{ y: -5 }}
-                className={`relative w-60 h-80 rounded-2xl bg-[#bcae94]/60 backdrop-blur-md border border-[#9d8c73] shadow-[0_4px_10px_rgba(0,0,0,0.2)] flex flex-col justify-end p-6 transition-all duration-300 ${i === 0 ? "border-2 border-[#f5f0e6]" : ""
-                  }`}
-              >
-                  <div className="absolute inset-0 rounded-2xl bg-[#b8a782]/30">
-        <img
-          src= {item.image}
-          alt="Top Border"
-          className="w-full h-full object-cover"
-        />
+              <Link to={item.link}>
+  <motion.div
+    key={i}
+    whileHover={{ y: -5 }}
+    className={`relative w-60 h-80 rounded-2xl bg-[#bcae94]/60 backdrop-blur-md border border-[#9d8c73] shadow-[0_4px_10px_rgba(0,0,0,0.2)] flex flex-col justify-end p-6 transition-all duration-300 ${i === 0 ? "border-2 border-[#f5f0e6]" : ""}`}
+  >
+    <div className="absolute inset-0 rounded-2xl bg-[#b8a782]/30">
+      <img
+        src={item.image}
+        alt={item.title}
+        className="w-full h-full object-cover"
+      />
+    </div>
+
+    <div className="relative z-10 flex items-center">
+      <h3 className="text-[#f5f0e6] text-sm font-medium leading-snug mb-3 uppercase tracking-wide">
+        {item.title}
+      </h3>
+      <div className="w-8 h-8 rounded-full bg-[#f5f0e6]/90 flex items-center justify-center">
+        <ArrowRight className="w-4 h-4 text-[#7a6a53]" />
       </div>
-                <div className="relative z-10 flex  items-center">
-                  <h3 className="text-[#f5f0e6] text-sm font-medium leading-snug mb-3 uppercase tracking-wide">
-                    {item.title}
-                  </h3>
-                  <div className="w-8 h-8 rounded-full bg-[#f5f0e6]/90 flex items-center justify-center">
-                    <ArrowRight className="w-4 h-4 text-[#7a6a53]" />
-                  </div>
-                </div>
-              </motion.div>
+    </div>
+  </motion.div>
+</Link>
+
             ))}
           </div>
 
-          {/* <div className="flex justify-center mt-12 gap-2">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#f5f0e6]" />
-            <span className="w-2.5 h-2.5 rounded-full bg-[#a39278]" />
-            <span className="w-2.5 h-2.5 rounded-full bg-[#a39278]" />
-          </div> */}
+          
         </div>
       </section>
 
@@ -299,11 +299,11 @@ const Home = () => {
               </button>
             </div>
           </div>
-          <div className="flex justify-center gap-3 mt-12">
+          {/* <div className="flex justify-center gap-3 mt-12">
             <div className="w-3 h-3 rounded-full bg-[#4a3820]"></div>
             <div className="w-3 h-3 rounded-full bg-[#b5a185]"></div>
             <div className="w-3 h-3 rounded-full bg-[#b5a185]"></div>
-          </div>
+          </div> */}
         </div>
         <div className="absolute bottom-0 w-full z-10" style={{ marginBottom: "-5px" }}>
           <img src="/heroborder.png" alt="Bottom Border" className="w-full object-cover" />
@@ -367,7 +367,7 @@ const Home = () => {
               />
               <PublicationCard
               img='publication-img4.jpg'
-                title="Online Resources: Temple Drawings, Archives"
+                title="Temple History"
                 author="By Sthapathya Veda"
                 date="24.09.2025"
               />

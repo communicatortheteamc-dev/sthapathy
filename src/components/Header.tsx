@@ -32,12 +32,12 @@ const Header = () => {
           </div>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-5 xl:gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-serif tracking-wide transition-colors ${
+                className={`text-sm font-serif tracking-wide whitespace-nowrap transition-colors ${
                   location.pathname === link.path
                     ? "text-[#4a88b3] font-semibold"
                     : "text-white hover:text-[#4a88b3]"

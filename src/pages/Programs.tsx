@@ -5,12 +5,12 @@ const programs = [
     image: 'https://images.pexels.com/photos/1007025/pexels-photo-1007025.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
-    title: 'Priest & Sculptor Training Camps rooted in Agama and Shilpa Shastra traditions.',
+    title: 'Sculptor Enthusiastics',
     description: 'Comprehensive training for temple priests and sculptors in Agamic traditions, ritualistic practices, and traditional stone carving techniques passed down through generations.',
     image: 'https://images.pexels.com/photos/3408354/pexels-photo-3408354.jpeg?auto=compress&cs=tinysrgb&w=800',
   },
   {
-    title: 'Research Fellowships for scholars of Indian art, architecture, and Indology.',
+    title: ' Helping to research the intern Students.',
     description: 'Providing research fellowships for scholars to conduct in-depth studies on Sthapathya Veda, temple architecture, and ancient construction methodologies.',
     image: 'https://images.pexels.com/photos/301703/pexels-photo-301703.jpeg?auto=compress&cs=tinysrgb&w=800',
   },

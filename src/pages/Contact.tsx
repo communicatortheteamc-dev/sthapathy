@@ -58,7 +58,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold text-[#3a3020] mb-1">Email</h3>
-                    <p className="text-[#5a4a38]">Purvavedic@gmail.com</p>
+                    <p className="text-[#5a4a38]">Sthapathyafoundation@gmail.com</p>
                   </div>
                   <div className="absolute right-6 bottom-10 flex flex-col gap-4 z-10">
                     <a

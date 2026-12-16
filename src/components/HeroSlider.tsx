@@ -75,9 +75,9 @@ const HeroSlider = () => {
           {slides[currentSlide].description}
         </p>
 
-        <button className="bg-[#4a3820] hover:bg-[#5a4830] text-white px-8 py-3 rounded-full uppercase text-sm tracking-wider transition-colors shadow-md">
+        {/* <button className="bg-[#4a3820] hover:bg-[#5a4830] text-white px-8 py-3 rounded-full uppercase text-sm tracking-wider transition-colors shadow-md">
           Read More
-        </button>
+        </button> */}
 
         {/* Slider dots */}
         <div className="flex justify-center gap-3 mt-12">

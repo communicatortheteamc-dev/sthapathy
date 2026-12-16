@@ -45,9 +45,8 @@ export default function LatestProjectsAndTeam() {
   return (
     <div className="bg-[#b6a789]">
       {/* Latest Projects Section */}
-      <section className="relative overflow-hidden bg-[#A89D82] py-12 sm:py-16 md:py-20">
-        {/* Background Image */}
-        <div className="absolute inset-0 z-0">
+      {/* <section className="relative overflow-hidden bg-[#A89D82] py-12 sm:py-16 md:py-20">
+         <div className="absolute inset-0 z-0">
           <img
             src="/objectivebg.png"
             alt="Background Vector"
@@ -94,15 +93,13 @@ export default function LatestProjectsAndTeam() {
                   whileHover={{ y: -4 }}
                   className="relative h-40 sm:h-48 rounded-xl overflow-hidden bg-[#9D9276]/60 border border-[#9d8c73] backdrop-blur-sm shadow-[0_4px_10px_rgba(0,0,0,0.2)] flex items-end p-4 sm:p-6"
                 >
-                  {/* Background Image */}
-                  <img
+                   <img
                     src="/108-Divya-Desam.jpg"
                     alt="Divya Desam"
                     className="absolute inset-0 w-full h-full object-cover"
                   />
 
-                  {/* Overlay Content */}
-                  <div className="relative z-10 flex justify-between w-full items-center">
+                   <div className="relative z-10 flex justify-between w-full items-center">
                     <h4 className="text-[#f5f0e6] text-xs sm:text-sm font-medium uppercase tracking-wide">
                       108 Divya Desam Replicas
                     </h4>
@@ -118,15 +115,13 @@ export default function LatestProjectsAndTeam() {
                   whileHover={{ y: -4 }}
                   className="relative h-40 sm:h-48 rounded-xl overflow-hidden bg-[#9D9276]/60 border border-[#9d8c73] backdrop-blur-sm shadow-[0_4px_10px_rgba(0,0,0,0.2)] flex items-end p-4 sm:p-6"
                 >
-                  {/* Background Image */}
-                  <img
+                   <img
                     src="/swarnagiri-img.jpeg"
                     alt="Divya Desam"
                     className="absolute inset-0 w-full h-full object-cover"
                   />
 
-                  {/* Overlay Content */}
-                  <div className="relative z-10 flex justify-between w-full items-center">
+                   <div className="relative z-10 flex justify-between w-full items-center">
                     <h4 className="text-[#f5f0e6] text-xs sm:text-sm font-medium uppercase tracking-wide">
                       Swarnagiri
                     </h4>
@@ -139,8 +134,7 @@ export default function LatestProjectsAndTeam() {
               </div>
             </div>
 
-            {/* Right Side Shape */}
-            <div className="relative flex justify-center md:justify-start">
+             <div className="relative flex justify-center md:justify-start">
               <div className="w-64 sm:w-80 md:w-[470px] h-60 sm:h-80 md:h-[420px] bg-[#9D9276] rounded-lg">
                 <img
                   src="statue-hd1.jpg"
@@ -151,13 +145,9 @@ export default function LatestProjectsAndTeam() {
             </div>
           </div>
 
-          {/* <div className="flex justify-center">
-            <button className="px-6 py-2 bg-[#463f2f] text-[#f5f0e6] rounded-full text-sm tracking-wide">
-              VIEW ALL PROJECTS
-            </button>
-          </div> */}
+          
         </div>
-      </section>
+      </section> */}
 
 
       {/* Our Team Section */}
@@ -191,13 +181,17 @@ export default function LatestProjectsAndTeam() {
           <div className="flex flex-wrap justify-center gap-8">
             {teamMembers.map((team, index) => (
               <div key={index} className="flex flex-col items-center gap-4">
-                <div className="relative w-[220px] h-[220px] flex items-center justify-center mb-3">
+                <div className="relative w-[250px] h-[250px] flex items-center justify-center mb-3">
                   <img src="/ourgroup.png" alt="Frame" className="absolute inset-0 w-65 h-75 object-contain" />
-                  <img src={team.image} alt="" className="relative w-[140px] h-[140px]  rounded-full object-cover border-2 border-[#f5f0e6] shadow-md mt-5" />
+<img
+  src={team.image}
+  alt=""
+  className="relative w-[135px] h-[105px] rounded-full object-cover object-[center_top] border-2 border-[#f5f0e6] shadow-md mt-10"
+/>
                 </div>
                 <div>
                 <p className="text-[#463f2f] font-medium text-sm">{team.name}</p>
-                <p className="text-[#7a6a53] text-xs">{team.role}</p>
+                {/* <p className="text-[#7a6a53] text-xs">{team.role}</p> */}
                 </div>
               </div>
             ))}

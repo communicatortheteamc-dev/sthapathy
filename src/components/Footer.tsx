@@ -10,7 +10,7 @@ const Footer = () => {
               <img
                 src="/sthapathylogo.png"
                 alt="Logo"
-                className="h-20 w-54 object-cover"
+                className="h-20 w-auto max-w-full object-contain"
               />
             </div>
             <p className="text-[#d5c8b5] text-sm leading-relaxed py-2">
@@ -95,6 +95,14 @@ const Footer = () => {
                 Srinagar Vi. Maheswaram Mandal
                 RR Dt. Telangana - 501359
             </ul>
+             <div>
+                    <h3 className="font-semiboldtext-[#d5c8b5] mb-1">Phone:</h3>
+                    <p className="text-[#d5c8b5]">+91 9440525788</p>
+                  </div>
+                   <div>
+                    <h3 className="font-semiboldtext-[#d5c8b5] mb-1">Email:</h3>
+                    <p className="text-[#d5c8b5] break-all">Sthapathyafoundation@gmail.com</p>
+                  </div>
           </div>
         </div>
         {/* 
